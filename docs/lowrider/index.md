@@ -1080,7 +1080,7 @@ Start the YZ plates.
 
 * Move the core all the way to X_Max, the YZ_Max plate.
 * Secure your wires to the first position at the top of the Core.
-* Add in the Hose_Hooks to hold the wires. (new hose hooks, the longer ones go where the hose moves, short ones ho on eth middle and end brace)
+* Add in the Hose_Hooks to hold the wires. (new hose hooks, the longer ones go where the hose moves, short ones go on the middle and end brace)
 * The wires and hose get secured to your middle brace, the number of hose hooks vary depending on build size.
 * Leave a small loop in the wires at the max position.
 * You will be securing it the the brace just past halfway.
