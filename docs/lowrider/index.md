@@ -1474,6 +1474,8 @@ Old Video of this on an SKR Pro
 
 Z Leveling is just making sure the Beam is level with the work surface. The Z endstops are adjustable so there can be slight differences in each side's homing location. This adjustment lets you dial in the Z home location at each end of the beam as compared to your table. Most people do not need crazy Z accuracy but you do want to make sure it is pretty close. Getting under 0.1mm difference is pretty easy with this method.  To take this a bit further most Z accuracy critical projects have you surfacing your material so this step is not critical as that will get the surface as flat as possible. 
 
+Z leveling is not the same as tramming the router. See [Tramming Your LowRider Router](tramming.md) for that.
+
 You will need to do this again after you rebuild your beam with the strut plates but most likely it will still be very close. When the beam gets rebuilt you can surface your entire work surface to level the entire thing, but most reasonably flat tables do not need this to be done.
 
 The basics are take a few measurements at each end in the same place, average each side's position, then adjust the Z offset to account for the difference. The side with the more negative number gets adjusted. The more negative the number the higher that endstop is triggering. After the adjustments, save your config, reboot, and test it one more time. Again, this number is not as critical as it may seem to some.
